@@ -368,6 +368,12 @@
 
     const API_URL = "https://script.google.com/macros/s/AKfycbxQ5XMOh5BvMf0tfFSymoW_jbDM3F3PKvscEhJrePi5_b8A-0qE51DWJaGudY2yh7xAKw/exec";
 
+    function maskName(n) {
+      n = (n || "").trim();
+      if (n.length <= 1) return n;
+      return n.charAt(0) + "***" + n.charAt(n.length - 1);
+    }
+
     function searchStatus() {
       const mobile = document.getElementById("mobile").value.replace(/\D/g, "");
       const out = document.getElementById("result");
@@ -396,7 +402,7 @@
         out.innerHTML = items.map(it => `
           <div class="status-card">
             <span class="badge">${it.status || "Updated"}</span>
-            <div><strong>പേര്:</strong> ${it.name || "-"}</div>
+            <div><strong>പേര്:</strong> ${maskName(it.name) || "-"}</div>
             <div><strong>സേവനം:</strong> ${it.service || "-"}</div>
           </div>
         `).join("");
