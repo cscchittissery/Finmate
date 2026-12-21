@@ -1,0 +1,33 @@
+{
+  "name": "Finmate Associates",
+  "short_name": "Finmate",
+  "description": "Finmate Associates - Loan, CSC, Insurance & Other Services, Chittissery",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "handle_links": "preferred",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#FFB800",
+  "lang": "ml",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
