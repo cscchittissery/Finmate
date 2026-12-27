@@ -295,7 +295,7 @@
       <button type="button" id="installBtn" class="ib-btn">ഇൻസ്റ്റാൾ</button>
       <button type="button" id="installClose" class="ib-x" aria-label="Close">✕</button>
     </div>
-    <div class="updates-strip"><div class="updates-label">UPDATES</div><div class="updates-scroll"><div class="updates-track"><span id="updatesText">നിങ്ങളുടെ നിലവിലെ ലോൺ കുറഞ്ഞ പലിശത്തിലേക്കും കൂടുതൽ തുകയിലേക്കും ഇപ്പോൾ മാറ്റാം &nbsp;•&nbsp; PF Pension (Life Certificate) ഇനിയും പുതുക്കാത്തവർക്ക് ഇപ്പോൾ പുതുക്കാം. (വീട്ടിൽ വന്നും പുതുക്കുന്നതാണ്) &nbsp;•&nbsp; വാഹന പിഴകൾ 50% ഇളവോടു കൂടി ഇപ്പോൾ തീർപ്പാക്കാവുന്നതാണ്. ഈ അവസരം 31-12-2026 വരെ മാത്രം &nbsp;•&nbsp; </span><span aria-hidden="true"></span></div></div></div>
+    <div class="updates-strip"><div class="updates-label">UPDATES</div><div class="updates-scroll"><div class="updates-track"><span id="updatesText">നിങ്ങളുടെ നിലവിലെ ലോൺ കുറഞ്ഞ പലിശയിലേക്കും കൂടുതൽ തുകയിലേക്കും ഇപ്പോൾ മാറ്റാം &nbsp;•&nbsp; PF Pension (Life Certificate) ഇനിയും പുതുക്കാത്തവർക്ക് ഇപ്പോൾ പുതുക്കാം. (വീട്ടിൽ വന്നും പുതുക്കുന്നതാണ്) &nbsp;•&nbsp; വാഹന പിഴകൾ 50% ഇളവോടു കൂടി ഇപ്പോൾ തീർപ്പാക്കാവുന്നതാണ്. ഈ അവസരം 31-12-2026 വരെ മാത്രം &nbsp;•&nbsp; </span><span aria-hidden="true"></span></div></div></div>
 
     <div class="contact-row">
       <a class="contact-tile phone" href="tel:+919496123199" aria-label="Call Finmate">
@@ -383,7 +383,7 @@
       ]},
       csc: { title: "CSC സേവനങ്ങൾ", items: [
         ["PAN Card", "പുതിയത് / തിരുത്തൽ / നഷ്ടപ്പെട്ടത്"],
-        ["Aadhaar Services", "അപ്ഡേറ്റ് / ഡൗൺലോഡ് / ലിങ്കിംഗ്"],
+        ["CIBIL Report", "സിബിൽ റിപ്പോർട്ട് / തെറ്റുതിരുത്തൽ"],
         ["Certificates", "Income, Caste, Birth, Death, Residence"],
         ["Ration Card", "പുതിയത് / അംഗങ്ങളെ ചേർക്കൽ / തിരുത്തൽ"],
         ["Voter ID", "പുതിയത് / തിരുത്തൽ / മാറ്റം"],
@@ -408,7 +408,7 @@
     function openService(key){
       const data = SERVICES[key];
       document.getElementById("detail-title").textContent = data.title;
-      document.getElementById("detail-list").innerHTML = data.items.map(it => `<a class="service-item" href="https://wa.me/919496123199?text=${encodeURIComponent("Namaskaram, " + it[0] + " enquiry")}" target="_blank" rel="noopener"><div><b>${it[0]}</b><span>${it[1]}</span></div><span class="arrow">›</span></a>`).join("");
+      document.getElementById("detail-list").innerHTML = data.items.map(it => `<a class="service-item" href="https://wa.me/919496123199?text=${encodeURIComponent("നമസ്കാരം, " + it[0] + " enquiry")}" target="_blank" rel="noopener"><div><b>${it[0]}</b><span>${it[1]}</span></div><span class="arrow">›</span></a>`).join("");
       const card = document.getElementById("service-detail");
       card.classList.add("show");
       card.scrollIntoView({behavior:"smooth", block:"start"});
